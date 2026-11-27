@@ -351,10 +351,3 @@ java -jar meteo-app\target\meteo-app-1.0-SNAPSHOT-all.jar Girona
 
 ---
 
-## 9. Què cal lliurar
-
-- El projecte d'un sol mòdul `meteo` (apartats 2 a 7), **sense** la carpeta `target`.
-- El projecte multimòdul (apartat 8), **sense** les carpetes `target`.
-- Un document amb les respostes a les preguntes, incloent-hi:
-  - el problema que heu trobat a l'apartat 3 amb alguna dependència i com l'heu diagnosticat;
-  - les captures de pantalla de la finestra del programa i de l'arbre de dependències del projecte multimòdul.
